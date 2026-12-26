@@ -1,0 +1,17 @@
+[project]
+name = "option-pricing"
+version = "0.1.0"
+description = "Combien vaut une option ? Son prix, calculé de trois façons, puis une stratégie essayée en simulation."
+requires-python = "==3.13.*"  # la seule version essayée
+dependencies = [
+    "matplotlib>=3.10",
+    "numpy>=2",
+    "pandas>=3.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
